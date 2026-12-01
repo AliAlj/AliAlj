@@ -12,6 +12,10 @@
   <a href="mailto:alimjahmi@gmail.com"><img src="./assets/email.svg" alt="Email Ali at alimjahmi@gmail.com" width="160" height="44"></a>
 </p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=swift,ts,js,nodejs,postgres,py,git,githubactions&amp;theme=light&amp;perline=8" alt="Tech stack: Swift, TypeScript, JavaScript, Node.js, PostgreSQL, Python, Git, GitHub Actions">
+</p>
+
 <h3 align="center">My contributions, stacks on stacks on stacks.</h3>
 
 <p align="center">
